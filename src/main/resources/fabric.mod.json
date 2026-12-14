@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nightmarenight",
+  "version": "${version}",
+  "name": "Nightmare Night",
+  "description": "Random full-moon nights where folklore nightmares invade. Vote, spin the wheels, survive.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nightmarenight.NightmareNightMod"],
+    "client": ["com.nightmarenight.client.NightmareNightClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
